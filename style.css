@@ -1,0 +1,107 @@
+ @font-face {
+      font-family: 'y2k';
+      src: url('fonts/y2k.ttf') format('truetype');
+      font-weight: normal;
+      font-style: normal;
+    }
+
+    body {
+      background-image: url('https://images.openai.com/static-rsc-4/zeLXq8Ik86J0fht_9c8L6vZqBcSfQaK_L9-hAb-iBpEx0TnmDzSbmDfywzDkHe9cJSgUvRP6mtfzOtx2fmZ6yJsNiUx6SPL8aJtTeKlexjb_sqz0w8S6PicO0HhvkQuPesakJz_PhOpHNdv0QBY9opg7wsp8DJu88AFER1JmeQdYFIKcM6kWEtv4HES6xTlx?purpose=fullsize');
+      background-size: cover;
+    }
+
+    #y2k {
+      font-family: 'y2k', sans-serif;
+      font-size: 48px;
+      color: #ffffff;
+      text-shadow: 8px 8px 8px rgba(0, 0, 0, 0.7);
+      text-align: center;
+      padding-top: 20px;
+
+    }
+
+    .glow-text {
+  color: #ffffff;
+  cursor: pointer;
+  transition: text-shadow 0.3s ease;
+}
+
+.glow-text:hover {
+  text-shadow: 
+    0 0 10px #001945,
+    0 0 20px #00b1c2,
+    0 0 40px #90abe4;
+}
+
+.poster-wall {
+  position: relative;
+  width: 100%;
+  height: 600px; 
+  margin-top: 30px;
+}
+
+.poster {
+  position: absolute; 
+  width: 250px;      
+  height: auto;
+  border: 3px solid #ffffff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.7);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.poster1 {
+  top: 5%;
+  left: 10%;
+  transform: rotate(-8deg);
+}
+
+.poster2 {
+  top: 5%;
+  left: 38%;
+  transform: rotate(6deg);
+}
+
+.poster3 {
+  top: 10%;
+  right: 12%;
+  transform: rotate(-4deg);
+}
+
+.poster:hover {
+  transform: rotate(0deg) scale(1.1);
+  box-shadow: 0 0 20px #00b1c2;
+  z-index: 10;
+}
+
+#quote {
+  text-align: center; 
+}
+
+#quote h1 {
+  display: inline-block;     
+  background-color: #000000;  
+  color: #ffffff;             
+  padding: 6px 14px;          
+}
+
+footer {
+    text-align: center;
+    color: white;
+    padding: 25px 30px;
+    background: #050505;
+    border-top: 1px solid #393344;
+}
+
+footer h2 {
+    font-family: 'y2k', sans-serif;
+    color: var(--accent);
+    margin-bottom: 12px;
+}
+
+footer p {
+    color: var(--muted);
+    margin-top: 10px;
+    font-size: 14px;
+}
+
